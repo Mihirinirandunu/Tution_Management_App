@@ -6,6 +6,9 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
+//the reportadapter display a list of student reports in recyclerview
+//bindng each students name and report details to textview.
+
 class ReportAdapter (
     private val reports: List<Pair<String, String>> // name, detail
 ): RecyclerView.Adapter<ReportAdapter.ReportViewHolder>() {

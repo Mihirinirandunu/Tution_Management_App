@@ -15,6 +15,9 @@ import com.google.firebase.database.DatabaseError
 import com.google.firebase.database.FirebaseDatabase
 import com.google.firebase.database.ValueEventListener
 
+//the ReportsFragment displays attendence or result report for selected courses
+//fetching data from firebase and showing student details in a recyclerview
+
 
 class ReportsFragment : Fragment() {
 

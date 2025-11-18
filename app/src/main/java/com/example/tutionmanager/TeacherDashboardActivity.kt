@@ -16,6 +16,9 @@ import com.google.firebase.database.DatabaseError
 import com.google.firebase.database.FirebaseDatabase
 import com.google.firebase.database.ValueEventListener
 
+//the TeacherDashboardActivity lets teachers select a course and navigate
+//to different section like attendance,assigments,and result
+
 class TeacherDashboardActivity: AppCompatActivity() {
     private val auth = FirebaseAuth.getInstance()
     private val dbRef = FirebaseDatabase.getInstance().reference

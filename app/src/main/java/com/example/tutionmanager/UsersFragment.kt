@@ -17,6 +17,9 @@ import com.google.firebase.database.DatabaseError
 import com.google.firebase.database.FirebaseDatabase
 import com.google.firebase.database.ValueEventListener
 
+//this courses adapter binds a list of courses to a recyclerview,displaying courses names
+//and teacher details.it supports editing and deleting courses via callback functions passed
+//to the adapter
 
 class UsersFragment : Fragment() {
 

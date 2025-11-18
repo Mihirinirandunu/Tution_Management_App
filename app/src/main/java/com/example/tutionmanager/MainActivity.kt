@@ -18,7 +18,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        // ⏳ Add 3-second delay before checking login
+        //  Add 2-second delay before checking login
         Handler(Looper.getMainLooper()).postDelayed({
 
             val user = auth.currentUser
@@ -28,7 +28,7 @@ class MainActivity : AppCompatActivity() {
                     when (role) {
                         "admin" -> startActivity(Intent(this, AdminDashboardActivity::class.java))
                         "teacher" -> startActivity(Intent(this, TeacherDashboardActivity::class.java))
-                        //"student" -> startActivity(Intent(this, StudentDashboardActivity::class.java))
+                        "student" -> startActivity(Intent(this, StudentDashboardActivity::class.java))
                     }
                     finish()
                 }.addOnFailureListener {

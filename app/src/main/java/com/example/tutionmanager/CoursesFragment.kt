@@ -18,6 +18,9 @@ import com.google.firebase.database.DatabaseError
 import com.google.firebase.database.FirebaseDatabase
 import com.google.firebase.database.ValueEventListener
 
+// this courses fragment manage displaying,adding,editing, and deleting courses.
+// it fetches teacher data from firebase,displays  courses in recyclerview
+
 
 class CoursesFragment : Fragment() {
 

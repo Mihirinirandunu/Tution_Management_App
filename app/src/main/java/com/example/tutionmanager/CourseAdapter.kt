@@ -7,6 +7,9 @@ import android.widget.Button
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
+//this CourseAdapter binds a list of courses to a recyclerview,displaying
+//course names and teacher details
+
 class CourseAdapter (
     private val courses: List<Course>,
     private val teacherMap: Map<String, String>, // uid to name
